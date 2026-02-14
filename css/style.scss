@@ -1,0 +1,395 @@
+$display: (
+    b: block,
+    i: inline,
+    ib: inline-block,
+    f: flex,
+    g: grid,
+    n: none,
+    if: inline-flex
+);
+
+@each $name, $value in $display {
+    .d#{$name} {
+        display: $value;
+    }
+}
+
+
+
+
+$justufy: (
+    btw: space-between,
+    ar: space-around,
+    even: space-evenly,
+    center: center,
+    end: end,
+    start: start,
+    base: baseline
+);
+
+@each $name, $value in $justufy {
+    .jc-#{$name} {
+        justify-content: $value;
+    }
+
+    .ji-#{$name} {
+        justify-items: $value;
+    }
+
+    .js-#{$name} {
+        justify-self: $value;
+    }
+}
+
+
+
+
+
+$align: (
+    btw: space-between,
+    ar: space-around,
+    even: space-evenly,
+    center: center,
+    end: end,
+    start: start,
+    base: baseline
+);
+
+@each $name, $value in $align {
+    .ac-#{$name} {
+        align-content: $value;
+    }
+
+    .ai-#{$name} {
+        align-items: $value;
+    }
+
+    .as-#{$name} {
+        align-self: $value;
+    }
+}
+
+
+
+
+
+$text-decoration: (
+    n: none,
+    u: underline,
+    l: line-through
+);
+
+@each $name, $value in $text-decoration {
+    .td-#{$name} {
+        text-decoration: $value;
+    }
+}
+
+
+
+
+
+$position: (
+    r: relative,
+    a: absolute,
+    f: fixed,
+    s: sticky
+);
+
+@each $name, $value in $position {
+    .pos-#{$name} {
+        position: $value;
+    }
+}
+
+
+
+
+
+
+$text-align: (
+    c: center,
+    s: start,
+    e: end
+);
+
+@each $name, $value in $text-align {
+    .ta-#{$name} {
+        text-align: $value;
+    }
+}
+
+
+
+
+$flex-direction: (
+    c: column,
+    r: row,
+    cr: column-reverse,
+    rr: row-reverse
+);
+
+@each $name, $value in $flex-direction {
+    .fd-#{$name} {
+        flex-direction: $name;
+    }
+}
+
+
+$flex-wrap: (
+    w: wrap,
+    no: nowrap,
+    wr: wrap-reverse
+);
+
+@each $name, $value in $flex-wrap {
+    .fw-#{$name} {
+        flex-wrap: $value;
+    }
+}
+
+
+
+
+
+
+
+@mixin flex-center() {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@mixin flex($dir: row, $jus: stretch, $align: stretch, $gap) {
+    display: flex;
+    flex-direction: $dir;
+    justify-content: $jus;
+    align-items: $align;
+    gap: $gap;
+}
+
+
+
+
+
+
+@for $i from 1 to 1000 {
+
+    .w#{$i} {
+        width: #{$i}px;
+    }
+
+
+
+    .h#{$i} {
+        height: #{$i}px;
+    }
+
+
+
+    .gap#{$i} {
+        gap: #{$i}px;
+    }
+
+
+
+    .zi#{$i} {
+        z-index: #{$i};
+    }
+
+
+
+
+    .l#{$i} {
+        left: #{$i};
+    }
+
+    .r#{$i} {
+        right: #{$i};
+    }
+
+    .t#{$i} {
+        top: #{$i};
+    }
+
+    .b#{$i} {
+        bottom: #{$i};
+    }
+
+
+
+
+
+
+    .m#{$i} {
+        margin: #{$i}px;
+    }
+
+    .mb#{$i} {
+        margin-bottom: #{$i}px;
+    }
+
+    .mt#{$i} {
+        margin-top: #{$i}px;
+    }
+
+    .ml#{$i} {
+        margin-left: #{$i}px;
+    }
+
+    .mr#{$i} {
+        margin-right: #{$i}px;
+    }
+
+    .mx#{$i} {
+        margin: 0 #{$i}px;
+    }
+
+    .my#{$i} {
+        margin: #{$i}px 0;
+    }
+
+
+
+
+    .p#{$i} {
+        padding: #{$i}px;
+    }
+
+    .pb#{$i} {
+        padding-bottom: #{$i}px;
+    }
+
+    .pt#{$i} {
+        padding-top: #{$i}px;
+    }
+
+    .pl#{$i} {
+        padding-left: #{$i}px;
+    }
+
+    .pr#{$i} {
+        padding-right: #{$i}px;
+    }
+
+    .px#{$i} {
+        padding: 0 #{$i}px;
+    }
+
+    .py#{$i} {
+        padding: #{$i}px 0;
+    }
+
+
+
+    .br#{$i} {
+        border-radius: #{$i}px;
+    }
+
+
+    .order#{$i} {
+        order: $i;
+    }
+
+
+    .fg#{i} {
+        flex-grow: $i;
+    }
+}
+
+
+// ////////////////////////////////////
+
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Unbounded:wght@200..900&display=swap');
+
+$main-color: #1A3A27;
+$gray: #515753;
+$green: #2A7941;
+
+body {
+    font-family: "Lato", sans-serif;
+    font-size: 18px;
+    color: $main-color;
+    line-height: 150%;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    font-size: inherit;
+}
+
+h1 {
+    font-family: "Unbounded", sans-serif;
+    font-weight: 600;
+    font-size: 56px;
+    color: #FFFFFF;
+}
+
+h2 {
+    font-family: "Unbounded", sans-serif;
+    font-weight: 400;
+    font-size: 36px;
+}
+
+h3 {
+    font-family: "Unbounded", sans-serif;
+    font-weight: 400;
+    font-size: 28px;
+    color: inherit;
+}
+
+h4 {
+    font-family: "Unbounded", sans-serif;
+    font-size: 20px;
+    line-height: 140%;
+    color: $main-color;
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.view {
+    display: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 510px) {
+
+    .none {
+        display: none;
+    }
+
+    .view {
+        display: block;
+    }
+
+
+}
