@@ -298,6 +298,17 @@ $flex-wrap: (
 }
 
 
+
+@mixin btn($color: #FFFFFF, $bg: #3B9254) {
+    padding: 16px 30px;
+    background-color: $bg;
+    color: $color;
+    font-weight: 600;
+    text-transform: uppercase;
+    border-radius: 10px;
+    letter-spacing: 10%;
+}
+
 // ////////////////////////////////////
 
 @import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Unbounded:wght@200..900&display=swap');
@@ -359,7 +370,18 @@ h4 {
     display: none;
 }
 
+.bold_l {
+    font-weight: 700;
+}
 
+.bold_u {
+    font-family: "Unbounded", sans-serif;
+    font-weight: 600;
+}
+
+.btn {
+    @include btn;
+}
 
 
 

@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Unbounded:wght@200..900&display=swap");
 .db {
   display: block;
 }
@@ -100160,4 +100161,84 @@
 
 .fgi {
   flex-grow: 999;
+}
+
+body {
+  font-family: "Lato", sans-serif;
+  font-size: 18px;
+  color: #1A3A27;
+  line-height: 150%;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  font-size: inherit;
+}
+
+h1 {
+  font-family: "Unbounded", sans-serif;
+  font-weight: 600;
+  font-size: 56px;
+  color: #FFFFFF;
+}
+
+h2 {
+  font-family: "Unbounded", sans-serif;
+  font-weight: 400;
+  font-size: 36px;
+}
+
+h3 {
+  font-family: "Unbounded", sans-serif;
+  font-weight: 400;
+  font-size: 28px;
+  color: inherit;
+}
+
+h4 {
+  font-family: "Unbounded", sans-serif;
+  font-size: 20px;
+  line-height: 140%;
+  color: #1A3A27;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.view {
+  display: none;
+}
+
+.bold_l {
+  font-weight: 700;
+}
+
+.bold_u {
+  font-family: "Unbounded", sans-serif;
+  font-weight: 600;
+}
+
+.btn {
+  padding: 16px 30px;
+  background-color: #3B9254;
+  color: #FFFFFF;
+  font-weight: 700;
+  text-transform: uppercase;
+  border-radius: 10px;
+}
+
+@media (max-width: 510px) {
+  .none {
+    display: none;
+  }
+  .view {
+    display: block;
+  }
 }/*# sourceMappingURL=style.css.map */
