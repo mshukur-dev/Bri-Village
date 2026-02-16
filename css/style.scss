@@ -131,7 +131,7 @@ $flex-direction: (
 
 @each $name, $value in $flex-direction {
     .fd-#{$name} {
-        flex-direction: $name;
+        flex-direction: $value;
     }
 }
 
@@ -177,6 +177,10 @@ $flex-wrap: (
 
     .w#{$i} {
         width: #{$i}px;
+    }
+
+    .mw#{$i} {
+        max-width: #{$i}px;
     }
 
 
@@ -292,8 +296,12 @@ $flex-wrap: (
     }
 
 
-    .fg#{i} {
+    .fg#{$i} {
         flex-grow: $i;
+    }
+
+    .fz#{$i} {
+        font-size: #{$i}px;
     }
 }
 
@@ -338,12 +346,14 @@ h1 {
     font-weight: 600;
     font-size: 56px;
     color: #FFFFFF;
+    line-height: 110%;
 }
 
 h2 {
     font-family: "Unbounded", sans-serif;
     font-weight: 400;
     font-size: 36px;
+    line-height: 130%;
 }
 
 h3 {
@@ -357,7 +367,7 @@ h4 {
     font-family: "Unbounded", sans-serif;
     font-size: 20px;
     line-height: 140%;
-    color: $main-color;
+    color: inherit;
 }
 
 .container {
@@ -376,32 +386,256 @@ h4 {
 
 .bold_u {
     font-family: "Unbounded", sans-serif;
-    font-weight: 600;
 }
 
 .btn {
     @include btn;
+    width: fit-content;
+}
+.black_btn{
+    @include btn(white, #232120)
+}
+.intro{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.gray{
+    color: $gray;
+}
+
+.span_two{
+    grid-column: span 2;
 }
 
 
 
 
 
+.hero .container {
+    background: url(../img/hero.png) center/cover no-repeat;
+    min-height: 100vh;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+}
+
+
+.hero_txt {
+    color: white;
+}
+
+
+
+.reserve .container {
+    background: #429058;
+    color: white;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.reserve_form {
+    div {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        p {
+            text-transform: uppercase;
+        }
+    }
+}
+
+
+
+.best_wrapper{
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: 250px 250px;
+    gap: 20px;
+}
+
+.best_img3{
+    grid-column: span 2;
+    grid-row: span 2;
+}
+.best_img4{
+    grid-column: span 2;
+    grid-row: span 1;
+}
+.best_img5{
+    grid-column: span 2;
+    grid-row: span 1;
+}
 
 
 
 
 
+.rent .container{
+    background: #F0E7D9;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+
+
+.rent__img{
+    width: 100%;
+}
+
+
+
+.rent_arrow1{
+    left: 20px;
+    top: 50%;
+    transform: translate(0,-50%);
+}
+
+.rent_arrow2{
+    right: 20px;
+    top: 50%;
+    transform: translate(0,-50%);
+}
+
+
+
+.best_info_txt{
+    div{
+        p{
+            background: white;
+        }
+    }
+}
 
 
 
 
 
+.services_nav{
+    display: flex;
+    gap: 10px;
+    div{
+        padding: 12px 30px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        background-color: #EAF5ED;
+        // font-weight: 600;
+        text-transform: uppercase;
+        border-radius: 10px;
+        color: #2A7941;
+    }
+}
+
+.active_block{
+    background-color: #2A7941 !important;
+    color: white !important;
+}
+
+
+.service_wrapper{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 20px;
+    row-gap: 40px;
+    div{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        img{
+            border-radius: 10px;
+        }
+    }
+}
+
+
+.promotion_wrapper{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 200px 200px;
+    gap: 20px;
+    div{
+        padding: 30px;
+        background: #F6F6F6;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        gap: 15px;
+    }
+}
+
+.infrastructure{
+    background: #EAF5ED;
+    padding: 60px 0;
+}
+.infrastructure_wrapper{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: space-between;
+}
+
+.about .container{
+    display: flex;
+}
+.about_btn{
+    @include btn(#2A7941,#EAF5ED )
+}
+
+
+
+.our_wrapper{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    div{
+        background-color: #F8F8F8;
+        border-radius: 10px;
+        padding: 30px;
+    }
+}
 
 
 
 
+.help .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #429058;
+    padding: 30px;
+    border-radius: 10px;
+    h2{
+        color: white;
+        text-align: center;
+    }
+}
 
+
+
+
+.book .container{
+    background-color: #F0E7D9;
+    border-radius: 10px;
+    padding: 50px;
+}
+
+
+
+.reviews{
+    background: #EAF5ED;
+    padding: 60px 0;
+}
+
+.reviews_wrapper{
+    div {
+        background-color: white;
+        border-radius: 10px;
+    }
+}
 
 @media (max-width: 510px) {
 
