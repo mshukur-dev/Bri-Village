@@ -108254,6 +108254,10 @@ h4 {
   grid-column: span 2;
 }
 
+.green {
+  color: #2A7941;
+}
+
 .hero .container {
   background: url(../img/hero.png) center/cover no-repeat;
   min-height: 100vh;
@@ -108447,6 +108451,12 @@ h4 {
 .reviews_wrapper div {
   background-color: white;
   border-radius: 10px;
+}
+
+.footer_links {
+  display: flex;
+  justify-content: space-between;
+  gap: 100px;
 }
 
 @media (max-width: 510px) {

@@ -392,21 +392,27 @@ h4 {
     @include btn;
     width: fit-content;
 }
-.black_btn{
+
+.black_btn {
     @include btn(white, #232120)
 }
-.intro{
+
+.intro {
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
-.gray{
+.gray {
     color: $gray;
 }
 
-.span_two{
+.span_two {
     grid-column: span 2;
+}
+
+.green{
+    color: $green;
 }
 
 
@@ -442,6 +448,7 @@ h4 {
         display: flex;
         flex-direction: column;
         gap: 5px;
+
         p {
             text-transform: uppercase;
         }
@@ -450,22 +457,24 @@ h4 {
 
 
 
-.best_wrapper{
+.best_wrapper {
     display: grid;
     grid-template-columns: repeat(6, 1fr);
     grid-template-rows: 250px 250px;
     gap: 20px;
 }
 
-.best_img3{
+.best_img3 {
     grid-column: span 2;
     grid-row: span 2;
 }
-.best_img4{
+
+.best_img4 {
     grid-column: span 2;
     grid-row: span 1;
 }
-.best_img5{
+
+.best_img5 {
     grid-column: span 2;
     grid-row: span 1;
 }
@@ -474,7 +483,7 @@ h4 {
 
 
 
-.rent .container{
+.rent .container {
     background: #F0E7D9;
     padding: 40px;
     border-radius: 10px;
@@ -482,29 +491,29 @@ h4 {
 
 
 
-.rent__img{
+.rent__img {
     width: 100%;
 }
 
 
 
-.rent_arrow1{
+.rent_arrow1 {
     left: 20px;
     top: 50%;
-    transform: translate(0,-50%);
+    transform: translate(0, -50%);
 }
 
-.rent_arrow2{
+.rent_arrow2 {
     right: 20px;
     top: 50%;
-    transform: translate(0,-50%);
+    transform: translate(0, -50%);
 }
 
 
 
-.best_info_txt{
-    div{
-        p{
+.best_info_txt {
+    div {
+        p {
             background: white;
         }
     }
@@ -514,10 +523,11 @@ h4 {
 
 
 
-.services_nav{
+.services_nav {
     display: flex;
     gap: 10px;
-    div{
+
+    div {
         padding: 12px 30px;
         display: flex;
         align-items: center;
@@ -530,34 +540,37 @@ h4 {
     }
 }
 
-.active_block{
+.active_block {
     background-color: #2A7941 !important;
     color: white !important;
 }
 
 
-.service_wrapper{
+.service_wrapper {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     column-gap: 20px;
     row-gap: 40px;
-    div{
+
+    div {
         display: flex;
         flex-direction: column;
         gap: 20px;
-        img{
+
+        img {
             border-radius: 10px;
         }
     }
 }
 
 
-.promotion_wrapper{
+.promotion_wrapper {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     grid-template-rows: 200px 200px;
     gap: 20px;
-    div{
+
+    div {
         padding: 30px;
         background: #F6F6F6;
         border-radius: 10px;
@@ -568,30 +581,33 @@ h4 {
     }
 }
 
-.infrastructure{
+.infrastructure {
     background: #EAF5ED;
     padding: 60px 0;
 }
-.infrastructure_wrapper{
+
+.infrastructure_wrapper {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     justify-content: space-between;
 }
 
-.about .container{
+.about .container {
     display: flex;
 }
-.about_btn{
-    @include btn(#2A7941,#EAF5ED )
+
+.about_btn {
+    @include btn(#2A7941, #EAF5ED)
 }
 
 
 
-.our_wrapper{
+.our_wrapper {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
-    div{
+
+    div {
         background-color: #F8F8F8;
         border-radius: 10px;
         padding: 30px;
@@ -601,14 +617,15 @@ h4 {
 
 
 
-.help .container{
+.help .container {
     display: flex;
     justify-content: space-between;
     align-items: center;
     background-color: #429058;
     padding: 30px;
     border-radius: 10px;
-    h2{
+
+    h2 {
         color: white;
         text-align: center;
     }
@@ -617,7 +634,7 @@ h4 {
 
 
 
-.book .container{
+.book .container {
     background-color: #F0E7D9;
     border-radius: 10px;
     padding: 50px;
@@ -625,17 +642,31 @@ h4 {
 
 
 
-.reviews{
+.reviews {
     background: #EAF5ED;
     padding: 60px 0;
 }
 
-.reviews_wrapper{
+.reviews_wrapper {
     div {
         background-color: white;
         border-radius: 10px;
     }
 }
+
+
+
+
+
+
+
+.footer_links{
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+}
+
+
 
 @media (max-width: 510px) {
 
